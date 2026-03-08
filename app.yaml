@@ -1,0 +1,8 @@
+runtime: python310
+env: standard
+
+entrypoint: gunicorn -b :$PORT app:app
+
+env_variables:
+  # Replace underneath with your MongoDB Atlas Connection String
+  MONGO_URI: "mongodb+srv://<USER>:<PASSWORD>@<CLUSTER>.mongodb.net/attendance_system?retryWrites=true&w=majority"
